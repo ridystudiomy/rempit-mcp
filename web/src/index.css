@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Rempit Artwork / RempitStudio brand palette */
+:root {
+  --color-bg: #0b1020;
+  --color-card: #151b2e;
+  --color-card-2: #1b2340;
+  --color-line: #263052;
+  --color-line-strong: #374466;
+  --color-accent: #ff7a00;
+  --color-amber: #ffb000;
+  --color-flame: #ff4d1c;
+  --color-blue: #2d6bff;
+  --color-ink: #f5f7fa;
+  --color-muted: #aab4ca;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Sora", "Inter", system-ui, sans-serif;
+  --brand: linear-gradient(135deg, #ff4d1c 0%, #ff7a00 45%, #ffb000 100%);
+  color-scheme: dark;
+}
+
+::selection {
+  background: rgb(255 122 0 / 0.35);
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #495574 transparent;
+}
+
+.text-brand {
+  background: linear-gradient(120deg, #ff5a1f, #ff7a00 40%, #ffb000);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-brand {
+  background: var(--brand);
+  color: #170e06;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgb(255 122 0 / 0.25);
+  transition: filter 0.15s ease, transform 0.12s ease, opacity 0.15s ease;
+}
+
+.btn-brand:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.btn-brand:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.surface-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+}
+
+.surface-input {
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  color: var(--color-ink);
+  border-radius: 10px;
+  transition: border-color 0.15s ease;
+}
+
+.surface-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}

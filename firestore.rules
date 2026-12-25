@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(ownerUid) {
+      return request.auth != null && request.auth.uid == ownerUid;
+    }
+
+    match /connected_accounts/{accountId} {
+      allow read: if isOwner(resource.data.ownerUid);
+      allow create: if isOwner(request.resource.data.ownerUid);
+      allow update, delete: if isOwner(resource.data.ownerUid);
+    }
+
+    match /posts/{postId} {
+      allow read: if isOwner(resource.data.ownerUid);
+      allow create: if isOwner(request.resource.data.ownerUid);
+      allow update, delete: if isOwner(resource.data.ownerUid);
+
+      match /targets/{targetId} {
+        allow read, write: if request.auth != null
+          && get(/databases/$(database)/documents/posts/$(postId)).data.ownerUid == request.auth.uid;
+      }
+    }
+
+    match /oauth_states/{stateId} {
+      allow read, write: if false;
+    }
+  }
+}
