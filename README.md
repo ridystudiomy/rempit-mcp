@@ -4,7 +4,7 @@ Self-hosted, \$0–\$5/month social media post scheduler (**Buffer clone**) with
 
 ---
 
-## Beginner Step-by-Step Setup (Where to Click & What to Type)
+## Beginner Step-by-Step Setup
 
 ### Step 1: Create Your Firebase Project
 
