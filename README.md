@@ -1,4 +1,5 @@
-# Rempit-mcp
+# change Rempit-mcp to your mcp name, this is example only
+
 
 Self-hosted, \$0–\$5/month social media post scheduler (**Buffer clone**) with a **Web Dashboard** and an **MCP Server** so **Claude Code** can schedule posts to **Facebook Pages**, **Instagram**, **Threads**, and **TikTok**.
 
