@@ -6,7 +6,7 @@ Self-hosted, \$0–\$5/month social media post scheduler (**Buffer clone**) with
 ---
 
 ## Beginner Step-by-Step Setup
-
+## Change rempit-mcp to yourprojectname-mcp
 ### Step 1: Create Your Firebase Project
 
 1. Open [Firebase Console](https://console.firebase.google.com/) and sign in with your Google account.
